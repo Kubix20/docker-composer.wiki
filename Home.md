@@ -110,7 +110,7 @@ The **terminal** (initially collapsed) displays the output produced by the servi
 
 ### Managing stacks
 
-You can save a stack (preserving the current layout) at any time by clicking on the Save button. This will create a hidden directory in the currently set working directory with an XML file or override the file if it already exists. You can load a stack from a previously saved project by clicking on the Load button and opening the directory where it was previously saved.
+You can save a stack (preserving the current layout) at any time by clicking on the Save button. This will create a hidden directory in the currently set working directory with an XML file or override the file if it already exists. You can load a stack from a previously saved project by clicking on the Open button and opening the directory where it was previously saved.
 
 Alternatively, it is possible to import existing docker-compose YAML file by clicking on the Import button and opening the file. Similarly, it is also possible to export the stack as a docker compose YAML file and save it in a directory of your choice.
 

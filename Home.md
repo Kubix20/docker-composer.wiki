@@ -162,7 +162,7 @@ Viewing area:
 
 Objects (artifacts and connections):
 
-* Add new artifacts through the context menu opened by left clicking in an empty space of the graph area.
+* Add new artifacts through the context menu opened by right clicking in an empty space of the graph area.
 * Position an artifact by holding left click and dragging to the desired location.
 * Add a connection by dragging right click from the anchor on the source artifact to the corresponding target. 
 * Edit the properties of an object through the properties editor or directly in the node if applicable.

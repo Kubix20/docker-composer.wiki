@@ -81,7 +81,7 @@ The **image palette** allows you to search for images hosted in Docker Hub and e
   <b>Fig. 3:</b> Image palette
 </p>
 
-The **graph editor** is split between the toolbar at the top and the graph area itself. The toolbar allows you to perform actions such as adjusting the zoom level and clearing the graph editor. The graph area displays an interactive visual map of the stack containing the various artifacts that comprise the stack and their relationships.
+The **graph editor** is split between the toolbar at the top, and the graph area itself. The toolbar allows you to perform actions such as adjusting the zoom level and clearing the graph editor. The graph area displays an interactive visual map of the stack containing the various artifacts that comprise the stack and their relationships.
 
 <p align="center">
   <img width="500" height="416" src="https://github.com/Kubix20/docker-composer/wiki/images/graphEditor.png"/>

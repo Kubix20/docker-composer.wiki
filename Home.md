@@ -158,13 +158,13 @@ Viewing area:
 
 * Pan the view by holding right click with the mouse and dragging.
 * Adjust zoom level in the toolbar or through keyboard shortcuts.
-* Multiple selections by dragging right click with the mouse to select an area.
+* Multiple selections by dragging left click with the mouse to select an area.
 
 Objects (artifacts and connections):
 
 * Add new artifacts through the context menu opened by right clicking in an empty space of the graph area.
 * Position an artifact by holding left click and dragging to the desired location.
-* Add a connection by dragging right click from the anchor on the source artifact to the corresponding target. 
+* Add a connection by dragging left click from the anchor on the source artifact to the corresponding target. 
 * Edit the properties of an object through the properties editor or directly in the node if applicable.
 * Hover over an artifact to preview the output in YAML.
 * Clear the editor by clicking the clear button on the toolbar.

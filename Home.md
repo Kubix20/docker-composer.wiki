@@ -16,6 +16,7 @@ At the moment, only version 3 of Docker Compose is supported.
 
 * Visualize and edit Docker Compose stacks as a visual map of artifacts.
 * Static validations and feedback.
+* Integration with Docker Hub.
 * Execute Docker Compose CLI commands through the UI.
 * Visual feedback for running stacks.
 * Easily integrates with existing projects.
@@ -165,6 +166,7 @@ Objects (artifacts and connections):
 * Add new artifacts through the context menu opened by right clicking in an empty space of the graph area.
 * Position an artifact by holding left click and dragging to the desired location.
 * Add a connection by dragging left click from the anchor on the source artifact to the corresponding target. 
+* Reposition a connection by selecting it and dragging its anchor points.
 * Edit the properties of an object through the properties editor or directly in the node if applicable.
 * Hover over an artifact to preview the output in YAML.
 * Clear the editor by clicking the clear button on the toolbar.

@@ -52,7 +52,7 @@ The UI is split into five main panels: the **toolbar**, **image palette**, **pro
   <b>Fig. 1:</b> Layout
 </p>
 
-The **toolbar** (located at the top of the screen) includes to the left an area dedicated to controlling status LED which lights up different colors according to the state of the running stack and two buttons to start and stop the stack and on the right buttons for file management. Lastly, in the settings menu, you can set the working directory and adjust some output preferences when exporting files.
+The **toolbar** (located at the top of the screen) includes to the left an area dedicated to controlling status LED which lights up different colors according to the state of the running stack and a set of buttons to control the stack (such as starting and stopping) and on the right buttons for file management. Lastly, in the settings menu, you can set the working directory and adjust some output preferences when exporting files.
 
 <p align="center">
   <img width="800" height="32" src="https://github.com/Kubix20/docker-composer/wiki/images/toolbar.png"/>
@@ -73,7 +73,7 @@ The toolbar LED color code is shown bellow:
   <b>Table 1:</b> Toolbar LED color code
 </p>
 
-The **image palette** allows you to search for images hosted in Docker Hub and easily add new services by clicking and dragging the target image and dropping it in the graph editor area.
+The **image palette** allows you to search for images hosted in Docker Hub and easily add new services by clicking and dragging the target image and dropping it in the graph editor area. You can also access the image page hosted on Docker Hub by clicking on the info icon near the image.
 
 <p align="center">
   <img width="170" height="405" src="https://github.com/Kubix20/docker-composer/wiki/images/imagePalette.png"/>
@@ -91,7 +91,7 @@ The **graph editor** is split between the toolbar at the top, and the graph area
   <b>Fig. 4:</b> Graph editor
 </p>
 
-The **properties editor** is useful to access and edit the various properties of currently selected object (artifact or connection) in the graph editor.
+The **properties editor** is useful to access and edit the various properties of currently selected object (artifact or connection) in the graph editor. It also provides quick access to some helpful links such as the Docker Compose docs and image information on Docker Hub.
 
 <p align="center">
   <img width="170" height="322" src="https://github.com/Kubix20/docker-composer/wiki/images/propsEditor.png"/>
@@ -109,7 +109,7 @@ The **terminal** (initially collapsed) displays the output produced by the servi
   <b>Fig. 6:</b> Terminal
 </p>
 
-### Managing stacks
+### Managing files
 
 You can save a stack (preserving the current layout) at any time by clicking on the Save button. This will create a hidden directory in the currently set working directory with an XML file or override the file if it already exists. You can load a stack from a previously saved project by clicking on the Open button and opening the directory where it was previously saved.
 
